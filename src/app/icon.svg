@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Tubarão Metais">
+  <rect width="64" height="64" rx="16" fill="#151515"/>
+  <path d="M12 48L32 14L52 48H43.5L32 28.8L20.5 48H12Z" fill="#F4BC28"/>
+  <path d="M24 48L32 34.5L40 48H24Z" fill="#C62828"/>
+</svg>
